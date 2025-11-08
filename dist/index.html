@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <title>ABA assesment </title>
+    <link rel="stylesheet" href="./style.css">
+
+  </head>
+    
+  <body>
+  <!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>BehaveAsses — Mental Health & Assessments</title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome -->
+  <script src="https://kit.fontawesome.com/yourkitid.js" crossorigin="anonymous"></script>
+  <!-- If you don't have a kit, use the CDN below (comment out above and uncomment below) -->
+  <!-- <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" /> -->
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <img src="https://i.ibb.co/HLjgpcmy/images.png" alt="BehaveAsses Logo" class="logo">
+        <span class="brand-name">BehaveAsses</span>
+      </div>
+      <nav class="main-nav">
+        <a href="#services">Services</a>
+        <a href="#about">About</a>
+        <a href="#faq">FAQ</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <div class="cta">
+        <a class="btn btn-primary" href="#contact">Get Started</a>
+      </div>
+      <button class="mobile-menu-toggle" aria-label="toggle menu"><i class="fa fa-bars"></i></button>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div class="hero-left">
+        <h1>Empower Progress With Personalized Behavioral Care</h1>
+        <p class="lead">Behavioral assessments and therapy tailored for children and families — insurance-friendly, evidence-driven, and family-centered.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#services">Explore Services</a>
+          <a class="btn btn-ghost" href="#about">Learn More</a>
+        </div>
+      </div>
+      <div class="hero-right">
+        <img src="https://i.ibb.co/RpgKwhm8/istockphoto-1185931783-612x612.jpg" alt="child" />
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" class="section about">
+    <div class="container about-grid">
+      <div>
+        <span class="eyebrow">From Screening to Care</span>
+        <h2>Comprehensive Behavioral Health Support</h2>
+        <p>At BehaveAsses, we combine clinical experience and family-centered practices to deliver assessments (ABLLS, AFLLS, Dayc-2) and therapy that match each child's strengths and family needs.</p>
+        <a class="btn btn-primary" href="#services">View Services</a>
+      </div>
+      <div class="about-media">
+        <img src="https://images.unsplash.com/photo-1558979158-65a1eaa08691?q=80&w=900&auto=format&fit=crop&ixlib=rb-4.0.3&s=8d7a4413b2a6a5f5f1d4d3f22c1a2e2c" alt="family" />
+      </div>
+    </div>
+  </section>
+
+  <!-- Services + Embedded Dashboards -->
+  <section id="services" class="section services">
+    <div class="container">
+      <div class="section-header">
+        <h2>Our Services</h2>
+        <p>Choose a role to preview its dashboard and quick actions — Parent, Clinician, or Admin.</p>
+      </div>
+
+      <div class="tabs">
+        <div class="tab-buttons" role="tablist" aria-label="Dashboard tabs">
+          <button class="tab-btn active" data-tab="parent" role="tab">Parent</button>
+          <button class="tab-btn" data-tab="clinician" role="tab">Clinician</button>
+          <button class="tab-btn" data-tab="admin" role="tab">Admin</button>
+        </div>
+
+        <div class="tab-panels">
+          <!-- Parent Panel -->
+          <div id="parent" class="tab-panel active" role="tabpanel">
+            <h3>Parent Dashboard (Preview)</h3>
+            <p>Parents can complete a questionnaire to help us understand the child's strengths and needs. Once submitted, admin and clinicians will receive suggested assessments.</p>
+            <div class="card">
+              <p><strong>Child:</strong> <span id="parent-child-name">Riya P.</span></p>
+              <p><strong>Age:</strong> 5</p>
+              <p><strong>Status:</strong> Questionnaire not started</p>
+              <div class="actions">
+                <button id="start-questionnaire" class="btn btn-primary">Start Questionnaire</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Clinician Panel -->
+          <div id="clinician" class="tab-panel" role="tabpanel" aria-hidden="true">
+            <h3>Clinician Dashboard (Preview)</h3>
+            <p>Clinicians can view assigned clients and assessments.</p>
+            <div class="card">
+              <table class="simple-table" id="clinician-table" aria-describedby="clinician">
+                <thead>
+                  <tr><th>Client</th><th>Age</th><th>Assigned Assessments</th></tr>
+                </thead>
+                <tbody>
+                  <!-- JS populates -->
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+          <!-- Admin Panel -->
+          <div id="admin" class="tab-panel" role="tabpanel" aria-hidden="true">
+            <h3>Admin Dashboard (Preview)</h3>
+            <p>Admin can manage clinicians, clients, and assign assessments to new clients based on parent questionnaire answers.</p>
+
+            <div class="card admin-grid">
+              <div>
+                <h4>Assign Assessment to New Client</h4>
+                <label>
+                  Client name
+                  <input type="text" id="new-client-name" placeholder="Enter client's full name" />
+                </label>
+                <label>
+                  Age
+                  <input type="number" id="new-client-age" placeholder="Age" min="1" />
+                </label>
+                <label>
+                  Assign to Clinician
+                  <select id="assign-clinician">
+                    <!-- JS populates -->
+                  </select>
+                </label>
+                <label>
+                  Assessment
+                  <select id="assign-assessment">
+                    <!-- JS populates -->
+                  </select>
+                </label>
+                <div class="actions">
+                  <button id="btn-assign" class="btn btn-primary">Assign Assessment</button>
+                </div>
+              </div>
+
+              <div>
+                <h4>Clinicians</h4>
+                <ul id="clinician-list" class="simple-list">
+                  <!-- JS populates -->
+                </ul>
+
+                <h4>Recently Added Clients</h4>
+                <ul id="client-list" class="simple-list">
+                  <!-- JS populates -->
+                </ul>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="section faq">
+    <div class="container">
+      <h2>Frequently Asked</h2>
+      <div class="faq-grid">
+        <details>
+          <summary>What is an ABLLS assessment?</summary>
+          <p>ABLLS (Assessment of Basic Language and Learning Skills) evaluates language and critical learner skills for individualized intervention planning.</p>
+        </details>
+        <details>
+          <summary>How long until a clinician contacts me?</summary>
+          <p>After submission, a clinician typically reaches out within 2-3 business days (this can vary).</p>
+        </details>
+        <details>
+          <summary>Does insurance cover assessments?</summary>
+          <p>Coverage depends on the plan and region. Our team helps families navigate insurance options.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact / Footer -->
+  <footer id="contact" class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <img src="https://i.ibb.co/HLjgpcmy/images.png" alt="logo" class="footer-logo"/>
+        <p>BehaveAsses — compassionate assessment & care for children and families.</p>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <p>Phone: +91 98765 43210</p>
+        <p>Email: hello@behaveasses.example</p>
+      </div>
+      <div>
+        <h4>Quick links</h4>
+        <nav class="footer-nav">
+          <a href="#services">Services</a>
+          <a href="#faq">FAQ</a>
+          <a href="#contact">Contact</a>
+        </nav>
+      </div>
+    </div>
+    <div class="container copyright">
+      © <span id="year"></span> BehaveAsses. All rights reserved.
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
+    <script  src="./script.js"></script>
+
+  </body>
+  
+</html>
